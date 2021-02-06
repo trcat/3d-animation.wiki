@@ -1,3 +1,12 @@
 Welcome to the 3d-animation wiki!
 
 本 wiki 主要记录学习项目过程中的知识要点
+
+## 知识要点
+
+1. [perspective](https://developer.mozilla.org/zh-CN/docs/Web/CSS/perspective)：设定用户到 `z=0` 到距离。通常通过设定该属性，实现3d图形的深度效果。
+    - `word.html` 通过该属性控制文字在相同转动角度下的转动幅度效果（ps：该属性值越小，转动幅度就会越大，因为用户到 `z=0` 到距离近）
+
+2. [translate3d](https://developer.mozilla.org/zh-CN/docs/Web/CSS/transform-function/translate3d()): 从x、y、z轴到方向进行平移。x越大越靠右，y 越大越靠下，z 越大离用户就越近
+
+3. [rotate3d](https://developer.mozilla.org/zh-CN/docs/Web/CSS/transform-function/rotate3d()): 通过 x、y、z轴设定坐标点，原点与该点连接成轴，图像依赖该轴，根据指定的角度进行旋转。
