@@ -12,3 +12,5 @@ Welcome to the 3d-animation wiki!
 1. [translate3d(x,y,z)](https://developer.mozilla.org/zh-CN/docs/Web/CSS/transform-function/translate3d()): 从x、y、z轴到方向进行平移。x越大越靠右，y 越大越靠下，z 越大离用户就越近。
 
 1. [rotate3d(x,y,z,a)](https://developer.mozilla.org/zh-CN/docs/Web/CSS/transform-function/rotate3d()): 通过 x、y、z轴设定坐标点，原点与该点连接成轴，元素依赖该轴，根据指定的角度进行旋转。如果指定的角度为正数，则按照z轴的方向，向里进行旋转。
+
+1. [transform-style](https://developer.mozilla.org/en-US/docs/Web/CSS/transform-style): 值设置为 `preserve-3d`，使得该元素的子元素位于3d空间
